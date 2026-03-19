@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+{% block main %}
+    <table>
+        <thead>
+            <tr>
+                <th>Stock</th>
+                <th>Shares</th>
+                <th>Current price</th>
+                <th>Total value</th>
+                <th>Return</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for stock in stocks %}
+            <tr>
+                <td>{{ stock.name }}</td>
+                <td>{{ stock.shares }}</td>
+                <td>{{ stock.price }}</td>
+                <td>{{ stock.value }}</td>
+                <td>{{ stock.return }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <br><br>Cash balance: {{ cash }}
+    <br>Grand total: {{ total }}
+{% endblock %}

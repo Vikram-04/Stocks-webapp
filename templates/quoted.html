@@ -1,0 +1,23 @@
+{% extends "layout.html" %}
+{% block main %}
+
+    <div class="section">
+        <table>
+            <tbody>
+                <tr>
+                    <td>Company name</td>
+                    <td>{{ company["name"] }}</td>
+                </tr>
+                <tr>
+                    <td>Current price</td>
+                    <td>{{ price }}</td>
+                </tr>
+                <tr>
+                    <td>Symbol</td>
+                    <td>{{ company["symbol"] }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+{% endblock %}
